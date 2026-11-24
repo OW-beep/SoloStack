@@ -1869,6 +1869,9 @@ When a free trial exists, I test it on real work, not on sample tasks. And becau
 The criteria are deliberately plain: does it shorten the time a task takes, does it improve the quality of the work, and is that worth the monthly fee? The number of features on a pricing page is not one of the criteria.
 
 The same arithmetic applies in the niche categories, where the wrong tier is easiest to buy: [LLC formation services](/reviews/best-llc-formation-services-freelancers) for the legal setup, [Trainerize vs TrueCoach vs PTminder](/reviews/trainerize-vs-truecoach-vs-ptminder-freelance-personal-trainers) for fitness coaches, [AirGigs vs SoundBetter](/reviews/airgigs-vs-soundbetter-freelance-session-musicians) for session musicians, and [GlossGenius vs Vagaro vs StyleSeat](/reviews/glossgenius-vs-vagaro-vs-styleseat-freelance-beauty-professionals) for beauty professionals all reward the same free-first, decide-by-the-calendar approach.
+
+
+For the worked example of this checklist applied to a real stack — what I pay for, what runs on free plans, and what I trialled and dropped — see [what my freelance tool stack actually costs each month](/reviews/freelance-tool-stack-real-monthly-cost).
 `,
   },
   {
@@ -7380,6 +7383,196 @@ Everything else in this category is either on a free tier or was dropped after i
 The rule underneath is the same one I use for every tool category on this site: start free, pay when a specific gap starts costing real time, trial against real work rather than demos, and write the decision date in the calendar when the trial starts. AI tools change faster than any other category I cover, which is exactly why the stack should stay short — it is much easier to re-decide two subscriptions every few months than to audit seven.
 
 One adjacent category sits outside this stack entirely: a chatbot on your own site, answering prospective clients before they reach your inbox. It solves an enquiry problem rather than a production one, and the tools are compared in [AI chatbot tools for freelance consultants](/reviews/best-ai-chatbot-tools-freelance-consultants).
+
+
+The full cost picture, including the non-AI tools and the one accounting plan I pay for, is in [what my freelance tool stack actually costs each month](/reviews/freelance-tool-stack-real-monthly-cost).
+`,
+  },
+  {
+    slug: "freelance-tool-stack-real-monthly-cost",
+    category: "Guides",
+    title: "What My Freelance Tool Stack Actually Costs Each Month",
+    seoTitle: "What My Freelance Tool Stack Actually Costs (2026): The Real Monthly Breakdown",
+    seoDescription: "A solo freelancer's real tool-stack costs: about $40/month plus one accounting plan, the free tiers that actually cover the rest, what I trialled and dropped, and the rule that keeps the stack from growing back.",
+    dek: "Most 'what I spend on tools' posts list prices copied from pricing pages. This one lists what I actually pay — about $40 a month plus one accounting plan — what runs on free tiers, and what I trialled and dropped.",
+    verdict: "Three paid items — two AI subscriptions at about $40/month and one accounting plan — everything else on free tiers, and a rule that stops the stack growing back",
+    toolsCompared: 14,
+    readTime: "10 min read",
+    date: "2026-11-24",
+    checked: "2026-11-24",
+    faq: [
+      { q: "How much does a solo freelancer actually spend on software each month?", a: "It depends on the work, but my paid list is three items: ChatGPT Plus and Cursor Pro at roughly $20 each — about $40 a month — plus MoneyForward Cloud's Personal Mini plan for accounting and tax filing, which I pay in yen. Everything else I use daily runs on a free tier or was trialled and dropped. The honest answer for most solo freelancers is a short paid list and a long free one, not a $200 stack." },
+      { q: "Which freelance tools are worth paying for first?", a: "The one you open every day and the one that earns its fee back in a single job. For me that is a chat assistant for drafting and client communication, an AI coding tool on development projects, and the accounting tool that handles my tax filing. A tool that is opened twice a month has not earned a subscription yet, whatever its feature list says." },
+      { q: "How do I stop software subscriptions from piling up?", a: "Start free, pay only when a specific missing feature costs you real time, and when a trial starts, put its end date in your calendar the same day with a decision deadline. Most subscription creep is not bad tools — it is trials nobody made a decision about. The full checklist is in our freelance software buying checklist." },
+      { q: "Is the free tier of a tool ever enough for client work?", a: "Often, yes — for a solo freelancer. Claude's free plan covers my weekly long-document review, my time tracking, scheduling, design and newsletter all run on free plans, and several categories on this site have a genuinely complete free tier. Check what the free plan actually excludes before assuming it is a demo; the exclusion list, not the price, is the decision." },
+      { q: "Do payment fees count as part of the tool stack cost?", a: "They should. On a real $1,000 payment received through PayPal, about 7% never arrived once the receiving fee and the currency conversion spread combined — roughly $80–100 more than the same payment through Wise. A cheap tool with an expensive way of getting paid is not cheap. See our Wise vs PayPal comparison for the full breakdown." }
+    ],
+    body: `
+Most articles about freelance software cost read like pricing pages with verbs added: a list of tools,
+a list of monthly prices, a total at the bottom. The total is almost always wrong, because it assumes
+you pay for everything you use — and nobody who has freelanced for more than a year does that.
+Some tools are paid, some run on free tiers that genuinely cover the job, some were trialled and
+dropped, and some were replaced by a cheaper habit. This article is the honest version of that list:
+my actual stack, what each tool does in my week, and what I actually pay for it — confirmed against
+my own plan list, not copied from pricing pages.
+
+The short version first. I pay for three things: ChatGPT Plus at about $20 a month, Cursor Pro at
+about $20 a month — roughly $40 a month combined — and MoneyForward Cloud's Personal Mini plan,
+which handles my accounting and tax filing. Everything else below runs on a free plan or was
+trialled and dropped. If you came here for a $200-a-month stack, this is not that article — and
+that is the point.
+
+## The full stack, with what I actually pay
+
+| Tool | What it does in my week | What I pay |
+|---|---|---|
+| ChatGPT Plus | Daily drafting, client communication, first passes at documents | **~$20/month, paid** |
+| Cursor Pro | AI-assisted coding on development projects | **~$20/month, paid** |
+| MoneyForward Cloud | Accounting and tax filing; reconcile on each deposit instead of at month-end | **Paid — Personal Mini plan** |
+| Claude | Re-reading long documents and contracts | **$0 — free plan** |
+| Wise | Main way of receiving overseas client payments | **$0 subscription; fee per transfer** |
+| Toggl Track | Time tracking, including comparing estimated vs actual hours per project | **$0 — Free plan** |
+| Zapier | Automation — form submissions into a Notion database, plus a notification | **$0 — Free plan** |
+| Notion | Client and task management; one master list, one page per client | **$0 — Free plan** |
+| Calendly | Scheduling; clients pick from my open slots | **$0 — Free plan** |
+| Canva | Design | **$0 — Free plan** |
+| Kit | Newsletter (list of about 150 people) | **$0 — Free plan** |
+| Bitwarden | Password management | **$0 — Free plan** |
+| Loom | Screen recordings, only when needed | **$0 — Starter (free) plan** |
+| Google Drive + GitHub | File storage (free 15 GB tier) and code | **$0 — Free plans** |
+
+MoneyForward's Personal Mini is the only yen-denominated subscription in the stack: its official
+list price is ¥900 a month on annual billing (¥10,800 a year before tax). Everything else I run
+daily is a free plan, and that is a deliberate outcome, not an accident — the buying rule further
+down is what keeps it that way. Solo work rarely needs the paid tier of most tools; it needs the
+paid tier of the two or three tools the work actually runs on.
+
+## The paid subscriptions, and why they survived
+
+ChatGPT Plus is the daily driver: drafting, client communication, structuring articles, talking
+through code and data analysis. It earns its $20 because it is open all day, every day, and the
+paid tier removes the usage friction of the free plan — a tool you hesitate to open because of
+limits does not save time. The output is still a draft, not a deliverable; facts get checked and
+tone gets adjusted before anything client-facing goes out. The detailed comparison is in
+[Claude vs ChatGPT for freelance writers](/reviews/claude-vs-chatgpt-freelance-writers).
+
+Cursor Pro is the second paid tool, and it only earns its place because I ship code. At about
+$20 a month it is used on development projects, and the rule is non-negotiable: generated code
+gets reviewed and actually run before it ships, every time. If I stopped writing code, this
+would be the first subscription to go. See
+[Claude Code vs Cursor vs GitHub Copilot](/reviews/claude-code-vs-cursor-vs-github-copilot-freelance-developers).
+
+MoneyForward Cloud is the third, and the least glamorous: it is the one I pay for because the
+work is not optional. Tax filing has a deadline whether I enjoy bookkeeping or not, and the paid
+Personal Mini plan is what lets me file from the same place the records live. Everything else
+that touches money — receiving it through Wise, storing receipts, tracking time — runs free.
+
+Claude stays on the free plan and gets opened weekly, for the jobs it is best at: re-reading long
+drafts, checking whether a piece of writing sounds natural, and pulling the key points out of long
+documents. My usage is occasional enough that a second paid assistant has never justified itself.
+Paying for both ChatGPT and Claude would be the same hour saved, billed twice. The full AI
+breakdown, including what was trialled and dropped, is in
+[Best AI Tools for Freelancers in 2026](/reviews/best-ai-tools-freelancers).
+
+## What the stack used to cost — and what cutting it taught me
+
+The current paid list is not where I started. A couple of years into freelancing, writing eight
+to ten articles a month, I decided the way to write faster was to add more AI tools to the pipeline —
+one for the first draft, a separate one for rewriting, a separate one for SEO structure — at roughly
+$80–90 a month combined. The theory was clean: split the job into stages, let each tool specialise.
+The reality was the opposite. A 3,000–4,000 word article that used to take 50–55 minutes started
+taking about 70, because every tool had different output habits and text that looked fixed in one
+would get mangled by the next. Cutting back to one drafting tool and a lighter proofreading pass
+brought the cost down by roughly half and the time per article back down to 45–50 minutes.
+
+That is the test every tool in the table above has to pass: does it remove a step, or add one? If it
+does not clearly remove one, it is going to add one. The full version of that test is in
+[my software buying checklist](/reviews/freelance-software-buying-checklist).
+
+## The free and dropped tiers are part of the cost, too
+
+A stack is not only its subscriptions. The tools I trialled and did not keep are a cost I avoided,
+and they belong in the record: Grammarly was genuinely helpful for English checking and still did
+not make the cut, because the AI assistants already covered most of what I needed from it. AI image
+generators earned occasional use for exploring directions; Gamma was useful for presentation first
+drafts; Runway and AI video tools were trialled and not continued, because a plain screen recording
+was faster and more accurate for my work; ElevenLabs had no recurring job to do. In each case the
+trial was run against real work, not a demo, and the decision was made before the charge, not after.
+
+The same free-first logic runs through the rest of the stack. Toggl replaced Clockify after I tried
+both; Zapier replaced Make; Notion replaced Trello, which scattered information across too many
+places; Calendly replaced TidyCal; Kit replaced Mailchimp after a trial; Dropbox Sign was tried for
+proposals and left in favour of Google Docs exported to PDF. Trying the alternative first is what
+makes the current pick a decision rather than a default — and it is why the free rows in the table
+matter: a tool I use daily on a free tier costs $0, and presenting it at its paid list price is
+exactly how other people's stack-cost articles go wrong.
+
+## The hidden line item: getting paid
+
+Software subscriptions are the visible cost. The less visible one is what it costs to actually
+receive the money. The first time I got paid $1,000 by a US client through PayPal, I had mentally
+converted it at the day's rate and expected somewhere around the equivalent of $1,000 to land.
+What actually arrived was closer to 7% short — a combination of PayPal's receiving fee and a
+currency conversion rate that came in below the real market rate, neither of which is broken out
+clearly at the moment you receive the payment. The same payment through Wise left roughly $80–100
+more in my account, and just as importantly, Wise shows the fee and the exchange rate before the
+money moves. That experience changed the habit: I no longer judge a payment method by the invoiced
+amount, I check what actually arrives. Wise is now my main way of getting paid by overseas clients;
+PayPal stays for the occasional client who will not use anything else. The full numbers are in
+[Wise vs PayPal](/reviews/wise-vs-paypal-freelancers-international-payments), and the mechanics of
+where the money goes are in
+[why you received less than you invoiced](/reviews/received-less-than-invoice-foreign-client-payment).
+For the bookkeeping side — recording income at the rate on the day payment actually lands — see
+[how to track profit and loss in foreign currency](/reviews/how-to-track-profit-loss-foreign-currency-freelancer).
+
+Accounting itself got cheaper in time, if not in money, the same way: I used to reconcile overseas
+transactions in Excel at month-end, which took two to three hours; moving to MoneyForward Cloud and
+reconciling on each deposit instead brought that down to about an hour. The tool changed the routine,
+not just the record.
+
+## Common mistakes
+
+**Adding up list prices and calling it your cost.** A stack's real cost is what you pay, not what
+the pricing pages add up to. Free tiers, trials that ended, and tools you use once a month are not
+subscriptions, and presenting them as such inflates the number and misleads anyone copying the stack.
+
+**Paying twice for the same job.** ChatGPT, Claude and their rivals overlap heavily. Two paid
+assistants is almost never twice as good; it is the same hour saved, billed twice. The same applies
+outside AI: a paid tool that duplicates a free tier you already use is a second bill for one job.
+
+**Letting trials decide for you.** A trial that auto-renews is a decision made by nobody. When I
+start a trial now, its end date goes into my calendar the same day, with the decision made before
+the charge, not after.
+
+**Forgetting the payment fees.** On a $2,000 monthly invoice, the difference between Wise and PayPal
+can be $60–80 a month, every month — more than most single subscriptions on this page. Either the
+client covers the transfer fee or the rate is set with it already priced in; both are normal things
+to agree in a contract.
+
+**Buying for a business you do not have yet.** A full CRM at zero leads, a team project tool when
+you are the only person on the project, multi-currency accounting before you have ever billed a
+client abroad — the free or manual solution is usually right until the problem is actually costing
+you time or money.
+
+## How I actually run my stack
+
+My paid stack is ChatGPT Plus at about $20 a month as the daily driver, Cursor Pro at about
+$20 a month for development work, and MoneyForward Cloud's Personal Mini plan for accounting and
+tax filing — the daily bookkeeping and the return are the one job I will not leave to a free tier.
+Claude stays on the free plan for weekly long-document review. Toggl Track, Zapier, Notion,
+Calendly, Canva, Kit and Bitwarden all run on their free plans; Loom's free plan is called Starter
+and records a screen only when a recording is actually needed. Files live in Google Drive's free
+15 GB tier, code in GitHub Free, and the portfolio itself is a self-built Next.js site. The VPN
+comes out only on public Wi-Fi or while travelling, and Slack is where client communication
+happens — Discord is for gathering information, not for clients.
+
+The rule underneath has not changed since the $80–90-a-month lesson: start free, pay when a specific
+gap starts costing real time, trial against real work rather than demos, and write the decision date
+in the calendar when the trial starts. A short stack is much easier to re-decide every few months
+than a long one is to audit — and a stack you can re-decide is a stack that stays cheap.
+
+*Prices and plan details change frequently. Confirm current pricing directly on each provider's site
+before choosing — and if you copy this stack, copy the rule with it, not just the list.*
 `,
   },
 ];
